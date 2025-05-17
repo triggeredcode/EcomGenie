@@ -1,38 +1,31 @@
 {
-  "name": "ecomgenie",
+  "name": "ecomgenie-backend",
   "version": "1.0.0",
-  "description": "EcomGenie leverages advanced AI technology to provide personalized product recommendations from Amazon or other e-commerce, tailored specifically to your unique needs and preferences. Whether you’re looking for the latest gadgets, fashion trends, or everyday essentials, our AI Copilot ensures you find the perfect product every time. Experience a smarter, more intuitive shopping journey with our AI-powered assistant.",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js"
-  },
-  "keywords": [
-    "Ai-assistant",
-    "shopping-ai",
-    "amazon-shop-buddy",
-    "e-commerce",
-    "AI product recommendations",
-    "personalized shopping",
-    "Amazon products",
-    "AI Copilot",
-    "smart shopping",
-    "product discovery",
-    "tailored recommendations",
-    "shopping assistant",
-    "AI technology",
-    "intuitive shopping"
-  ],
+  "description": "EcomGenie NestJS backend — product scraping, caching, and AI copilot",
   "author": "Omkar Tripathi",
   "license": "ISC",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main"
+  },
   "dependencies": {
     "@copilotkit/runtime": "^1.3.2",
-    "axios": "^1.7.7",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.21.0",
-    "groq-sdk": "^0.7.0",
-    "mongoose": "^8.7.0",
-    "zod": "^3.23.8"
+    "@nestjs/common": "^10.3.3",
+    "@nestjs/config": "^3.2.0",
+    "@nestjs/core": "^10.3.3",
+    "@nestjs/platform-express": "^10.3.3",
+    "axios": "^1.6.7",
+    "cache-manager": "^5.4.0",
+    "groq-sdk": "^0.3.3",
+    "reflect-metadata": "^0.2.1",
+    "rxjs": "^7.8.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.3.2",
+    "@types/node": "^20.11.19",
+    "typescript": "^5.3.3"
   }
 }
