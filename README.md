@@ -54,6 +54,12 @@ Before running the application, you need to set up the following environment var
 
 You can set these variables in a `.env` file at the root of the project.
 
+## Tech Stack
+
+- **Backend**: NestJS (TypeScript), Groq AI, CopilotKit
+- **Frontend**: React, Vite, Tailwind CSS
+- **APIs**: ScraperAPI for product data, Groq for AI recommendations
+
 ## Setup
 
 ### Backend
@@ -66,6 +72,11 @@ You can set these variables in a `.env` file at the root of the project.
 2. **Install dependencies:**
    ```sh
    npm install
+   ```
+
+3. **Build the project:**
+   ```sh
+   npm run build
    ```
 
 ### Frontend
@@ -85,7 +96,7 @@ You can set these variables in a `.env` file at the root of the project.
 1. **Start the backend server:**
    ```sh
    cd backend
-   node index.js
+   npm run start:dev
    ```
 
 2. **Start the frontend development server:**
